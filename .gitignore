@@ -1,0 +1,62 @@
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+.zed/
+.nova/
+
+# logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# environment / local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# Node / Expo
+node_modules/
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+mobile/.metro-health-check*
+mobile/*.tsbuildinfo
+
+# Expo generated native folders
+mobile/ios/
+mobile/android/
+
+# PHP / Laravel
+backend/vendor/
+backend/node_modules/
+backend/public/build/
+backend/public/hot
+backend/public/storage/
+backend/storage/*.key
+backend/storage/pail/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/testing/
+backend/storage/framework/views/
+backend/storage/logs/
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+backend/.phpunit.result.cache
+backend/.phpunit.cache/
+backend/.phpactor.json
+backend/auth.json
+
+# Local databases
+*.sqlite
+*.sqlite3
+backend/database/*.sqlite
